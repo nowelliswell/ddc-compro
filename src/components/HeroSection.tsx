@@ -35,7 +35,7 @@ const HeroSection = () => {
                 Booking Sekarang <ArrowRight className="ml-2 h-5 w-5" />
               </Button>
             </a>
-            <a href="https://wa.me/62211234567" target="_blank" rel="noopener noreferrer">
+            <a href="https://wa.me/6285701733651" target="_blank" rel="noopener noreferrer">
               <Button variant="outline" size="lg" className="text-base px-8">
                 <Phone className="mr-2 h-5 w-5" /> Hubungi Kami
               </Button>

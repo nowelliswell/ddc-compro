@@ -13,7 +13,7 @@ const Footer = () => {
           <p className="text-primary-foreground/80 mb-6 text-lg max-w-xl mx-auto">
             Jangan tunda kesehatan gigi Anda. Booking jadwal sekarang dan rasakan pelayanan klinik gigi terbaik!
           </p>
-          <a href="https://wa.me/62211234567?text=Halo%2C%20saya%20ingin%20booking%20dokter%20gigi" target="_blank" rel="noopener noreferrer">
+          <a href="https://wa.me/6285701733651?text=Halo%2C%20saya%20ingin%20booking%20dokter%20gigi" target="_blank" rel="noopener noreferrer">
             <Button variant="secondary" size="lg" className="text-base px-10">
               <MessageCircle className="mr-2 h-5 w-5" /> Booking Sekarang
             </Button>
@@ -44,7 +44,7 @@ const Footer = () => {
               </li>
               <li className="flex items-center gap-2">
                 <MessageCircle className="h-4 w-4 shrink-0" />
-                WhatsApp: 0812-3456-7890
+                WhatsApp: 085701733651
               </li>
             </ul>
           </div>

@@ -50,7 +50,7 @@ const BookingSection = () => {
         </div>
 
         <div className="text-center">
-          <a href="https://wa.me/62211234567?text=Halo%2C%20saya%20ingin%20booking%20dokter%20gigi" target="_blank" rel="noopener noreferrer">
+          <a href="https://wa.me/6285701733651?text=Halo%2C%20saya%20ingin%20booking%20dokter%20gigi" target="_blank" rel="noopener noreferrer">
             <Button size="lg" className="text-base px-10">
               <MessageCircle className="mr-2 h-5 w-5" /> Booking via WhatsApp
             </Button>
